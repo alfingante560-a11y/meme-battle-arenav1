@@ -1,0 +1,10 @@
+{
+  "appId": "com.memebattle.arena",
+  "appName": "Meme Battle Arena",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0f172a"
+  }
+}
